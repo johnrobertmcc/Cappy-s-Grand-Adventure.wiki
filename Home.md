@@ -1,4 +1,4 @@
-Cappy's Grand Adventure, a platform game written in javascript that follows the story of Captain, a homeless shiba-inu from Sheffield, as he navigates through Morton Williams looking for a tasty steak and tries to find his forever home.
+Cappy's Grand Adventure, a platform game written in javascript that follows the story of Captain, a homeless shiba-inu from Sheffield, as he navigates through Morton Williams looking for a tasty steak, while avoiding the manager and employees.
 
 # Basic Physics (10/12/20)
 - implement the basic x and y-axi movements required of a platformer
@@ -10,7 +10,6 @@ https://www.piskelapp.com/
 -running
 -walking
 -scratching
--'oh golly' face
 
 * Grocery Store
  -grocery assortment based on aisle (detailed below)
