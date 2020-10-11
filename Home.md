@@ -16,13 +16,13 @@ https://www.piskelapp.com/
 
 # Level design (10/14-15/20)
 -Create the design of the 10 levels, broke down below:
- *Level 1: Bleecker street
- *Level 2: Produce Section
- *Level 3: Snack and drink aisle
- *Level 4: Pasta aisle
- *Level 5: Grain and Cereal aisle
- *Level 6: Household and pet food aisle
- *Level 7: Bread aisle
- *Level 8: Frozen food Aisle
- *Level 9: Meat Aisle
- *Level 10: Escape from Morton Williams
+ * Level 1: Bleecker street
+ * Level 2: Produce Section
+ * Level 3: Snack and drink aisle
+ * Level 4: Pasta aisle
+ * Level 5: Grain and Cereal aisle
+ * Level 6: Household and pet food aisle
+ * Level 7: Bread aisle
+ * Level 8: Frozen food Aisle
+ * Level 9: Meat Aisle
+ * Level 10: Escape from Morton Williams
